@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+
+<html lang="tr"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-container-highest":"#d3e4fe","error":"#ba1a1a","surface-container-low":"#eff4ff","primary-fixed-dim":"#bec6e0","surface-dim":"#cbdbf5","on-primary":"#ffffff","border-subtle":"#E2E8F0","tertiary-fixed-dim":"#e5c096","on-tertiary-fixed-variant":"#5b4222","on-surface-variant":"#45464d","on-tertiary-container":"#9d7e59","on-error-container":"#93000a","border-structural":"#CBD5E1","surface-variant":"#d3e4fe","secondary-fixed-dim":"#93ccff","on-surface":"#0b1c30","outline-variant":"#c6c6cd","on-secondary-container":"#00476e","on-background":"#0b1c30","on-error":"#ffffff","pure-white":"#FFFFFF","outline":"#76777d","on-tertiary":"#ffffff","steel-accent":"#0369A1","tertiary-fixed":"#ffddb7","inverse-primary":"#bec6e0","inverse-surface":"#213145","canvas-light":"#F8FAFC","tertiary-container":"#2a1700","surface-bright":"#f8f9ff","surface-container":"#e5eeff","secondary-container":"#5bb8fe","on-primary-fixed":"#131b2e","error-container":"#ffdad6","surface-container-high":"#dce9ff","on-secondary":"#ffffff","primary":"#000000","on-secondary-fixed-variant":"#004b73","on-tertiary-fixed":"#2a1700","tertiary":"#000000","slate-surface":"#1E293B","on-primary-fixed-variant":"#3f465c","primary-fixed":"#dae2fd","background":"#f8f9ff","surface-tint":"#565e74","on-secondary-fixed":"#001d31","pale-steel":"#95AFDB","secondary-fixed":"#cce5ff","surface-container-lowest":"#ffffff","primary-container":"#131b2e","secondary":"#006398","on-primary-container":"#7c839b","surface":"#f8f9ff","inverse-on-surface":"#eaf1ff"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"space-md":"1rem","gutter":"1.5rem","space-sm":"0.5rem","space-xl":"2.5rem","margin-md":"3rem","margin":"1.5rem","space-xs":"0.25rem","space-2xl":"4rem","space-lg":"1.5rem","space-3xl":"6rem","margin-lg":"5rem","gutter-lg":"2rem"},fontFamily:{"headline-xl":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"headline-xl-mobile":["Plus Jakarta Sans"],"display-hero-mobile":["Plus Jakarta Sans"],"display-hero":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"label-technical":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"]},fontSize:{"headline-xl":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-lg":["18px",{"lineHeight":"30px","letterSpacing":"0em","fontWeight":"400"}],"body-md":["15px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"400"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"700"}],"display-hero-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"display-hero":["56px",{"lineHeight":"68px","letterSpacing":"-0.03em","fontWeight":"700"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.03em","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"400"}],"label-technical":["11px",{"lineHeight":"14px","letterSpacing":"0.1em","fontWeight":"700"}],"headline-md":["22px",{"lineHeight":"30px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-lg":["30px",{"lineHeight":"38px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.06em","fontWeight":"600"}],"headline-sm":["18px",{"lineHeight":"26px","letterSpacing":"0em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased">
+<!-- TOP UTILITY BAR (matching bialine.com header structure) -->
+<!-- MAIN NAVIGATION HEADER -->
+<header class="absolute top-0 left-0 right-0 z-40 bg-transparent border-b border-white/10 backdrop-blur-md">
+<div class="h-14 lg:h-16 max-w-[1380px] mx-auto px-margin lg:px-margin-lg flex items-center justify-between gap-gutter">
+<!-- Brand Logo using https://lh3.googleusercontent.com/aida/ALJJyrAey97gfKDy49zhY5whIg8F0F6THpuF0Jrskq4wTqh_iwP1IjphrDqi71yTRw9lNvClkSaPOHx5ztXVspIknw4wCyIjZzxbxncdd9ts3yxPvezbsCrcQbZmdwVxSePzWOjSvFuoXcoPpcfCUBVUFk168Bgp71pXwmtkxjIsDzAXBBK3RdhFea6KFdn8TX5ArCgNR8udar8aiRAEvomSZYv0czuJfsUMUfJdLua-YnwkFg with sharp contrast filter for light header -->
+<a class="flex items-center gap-space-sm group focus:outline-none shrink-0" data-path="anasayfa" href="#">
+<img alt="Bialine Cephe Sistem Çözümleri" class="h-7 lg:h-8 w-auto" src="https://lh3.googleusercontent.com/aida/ALJJyrAey97gfKDy49zhY5whIg8F0F6THpuF0Jrskq4wTqh_iwP1IjphrDqi71yTRw9lNvClkSaPOHx5ztXVspIknw4wCyIjZzxbxncdd9ts3yxPvezbsCrcQbZmdwVxSePzWOjSvFuoXcoPpcfCUBVUFk168Bgp71pXwmtkxjIsDzAXBBK3RdhFea6KFdn8TX5ArCgNR8udar8aiRAEvomSZYv0czuJfsUMUfJdLua-YnwkFg"/>
+</a>
+<!-- Navigation Menu Items Matching bialine.com exactly with elegant overline indicator -->
+<nav class="hidden lg:flex items-center gap-7"><a class="font-label-lg text-label-lg text-white/80 hover:text-white border-t-2 border-transparent hover:border-white/50 pt-1 whitespace-nowrap transition-colors" data-path="anasayfa" href="#">Anasayfa</a><a class="font-label-lg text-label-lg text-white/80 hover:text-white border-t-2 border-transparent hover:border-white/50 pt-1 whitespace-nowrap transition-colors" data-path="hakkimizda" href="#">Hakkımızda</a><div class="relative group"><a class="flex items-center gap-1 font-label-lg text-label-lg text-white/80 hover:text-white border-t-2 border-transparent hover:border-white/50 pt-1 whitespace-nowrap transition-colors" data-path="cephe-sistem-cozumleri" href="#cozumler"><span>Cephe Sistem Çözümleri</span><span class="material-symbols-outlined text-[16px] text-white/60 group-hover:rotate-180 transition-transform duration-200">keyboard_arrow_down</span></a><div class="absolute left-0 top-full pt-3 hidden group-hover:block w-64"><div class="bg-[#0b1320]/95 backdrop-blur-xl border border-white/15 rounded-DEFAULT shadow-2xl py-2 flex flex-col"><a class="px-4 py-2.5 text-[13px] font-medium text-white/90 hover:bg-white/10 hover:text-secondary-container flex items-center justify-between" href="#cozumler"><span>Dekoratif Cephe Sistemleri</span><span class="material-symbols-outlined text-[14px]">arrow_right</span></a><a class="px-4 py-2.5 text-[13px] font-medium text-white/90 hover:bg-white/10 hover:text-secondary-container flex items-center justify-between" href="#cozumler"><span>Alüminyum Cephe Sistemleri</span><span class="material-symbols-outlined text-[14px]">arrow_right</span></a><a class="px-4 py-2.5 text-[13px] font-medium text-white/90 hover:bg-white/10 hover:text-secondary-container flex items-center justify-between" href="#cozumler"><span>Silikon Cam Cephe Sistemleri</span><span class="material-symbols-outlined text-[14px]">arrow_right</span></a><a class="px-4 py-2.5 text-[13px] font-medium text-white/90 hover:bg-white/10 hover:text-secondary-container flex items-center justify-between" href="#cozumler"><span>Seramik Cephe Sistemleri</span><span class="material-symbols-outlined text-[14px]">arrow_right</span></a></div></div></div><a class="font-label-lg text-label-lg text-white/80 hover:text-white border-t-2 border-transparent hover:border-white/50 pt-1 whitespace-nowrap transition-colors" data-path="referanslar" href="#">Referanslar</a><a class="font-label-lg text-label-lg text-white/80 hover:text-white border-t-2 border-transparent hover:border-white/50 pt-1 whitespace-nowrap transition-colors" data-path="katalog" href="/wp-content/uploads/2025/09/Bialine-Sove-Katalogu-2025.pdf">Katalog</a><a class="font-label-lg text-label-lg text-white/80 hover:text-white border-t-2 border-transparent hover:border-white/50 pt-1 whitespace-nowrap transition-colors" data-path="iletisim" href="#iletisim-bolumu">İletişim</a></nav>
+<!-- Right Header Actions: Search, Direct Call & Teklif Al -->
+<div class="flex items-center gap-4"><button class="w-9 h-9 rounded-full flex items-center justify-center text-white/80 hover:text-white hover:bg-white/10 transition-colors" title="Ara" type="button"><span class="material-symbols-outlined text-[18px]">search</span></button><a class="inline-flex items-center justify-center h-9 px-4 bg-transparent hover:bg-white/10 text-white border border-white/80 font-label-md text-label-md rounded-DEFAULT transition-all focus:outline-none focus:ring-2 focus:ring-secondary whitespace-nowrap font-semibold" data-path="teklif-al" href="#teklif-al">Teklif Al</a></div>
+</div>
+</header>
+<main class="w-full pt-0 bg-surface"><div class="flex flex-col w-full">
+<!-- HERO SECTION WITH EDITORIAL ARCHITECTURAL SCULPTURE -->
+<section class="relative w-full bg-primary-container text-on-primary overflow-hidden pb-space-3xl pt-space-3xl lg:pt-space-3xl">
+<div class="absolute inset-0 opacity-20 pointer-events-none" style="background-image: radial-gradient(circle at 75% 20%, #5bb8fe 0%, transparent 45%), radial-gradient(circle at 10% 80%, #0369a1 0%, transparent 40%);"></div>
+<div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: linear-gradient(to right, #ffffff 1px, transparent 1px), linear-gradient(to bottom, #ffffff 1px, transparent 1px); background-size: 64px 64px;"></div>
+<div class="relative max-w-[1380px] mx-auto px-margin lg:px-margin-lg">
+<!-- Breadcrumb Navigation -->
+<nav aria-label="Ekmek Kırıntısı" class="flex items-center gap-space-xs text-pale-steel mb-space-lg">
+<a class="font-label-md text-label-md hover:text-pure-white transition-colors flex items-center gap-1" data-path="anasayfa" href="#">
+<span class="material-symbols-outlined text-[16px]">home</span>
+<span>Ana Sayfa</span>
+</a>
+<span class="material-symbols-outlined text-[14px] opacity-40">chevron_right</span>
+<span class="font-label-md text-label-md text-secondary-container">İletişim &amp; Proje Teklifi</span>
+</nav>
+<!-- Main Headline Block with Monospace Technical Accent -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
+<div class="lg:col-span-8 flex flex-col gap-space-sm">
+<div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-white/10 backdrop-blur-md">
+<span class="w-2 h-2 rounded-full bg-secondary-container animate-pulse"></span>
+<span class="font-label-technical text-label-technical tracking-widest text-secondary-container uppercase">Mühendislik &amp; Şantiye Desteği</span>
+</div>
+<h1 class="font-display-hero text-display-hero text-pure-white tracking-tight">
+            Bizimle İletişime Geçin &amp; <span class="text-secondary-container">Proje Teklifi</span> Alın
+          </h1>
+<p class="font-body-lg text-body-lg text-pale-steel max-w-2xl mt-space-xs">
+            Şantiye keşfi, teknik danışmanlık, birebir numune ve metraj bazlı net bütçelendirme için cephe mimarları ve statik uzmanlarımız projenize hazır.
+          </p>
+</div>
+<div class="lg:col-span-4 flex flex-col items-start lg:items-end justify-end gap-space-sm">
+<div class="bg-slate-surface/90 backdrop-blur-md p-space-md rounded-xl shadow-xl w-full max-w-xs">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-technical text-label-technical text-pale-steel uppercase">Ortalama Dönüş Süresi</span>
+<span class="material-symbols-outlined text-secondary-container text-[18px]">bolt</span>
+</div>
+<div class="font-headline-md text-headline-md text-pure-white flex items-baseline gap-1">
+<span>&lt; 4</span>
+<span class="font-body-sm text-body-sm text-pale-steel">İş Saati İçinde</span>
+</div>
+<p class="font-body-sm text-body-sm text-pale-steel/80 mt-1">Ön statik ve metraj analizi doğrudan proje masasına aktarılır.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CONTACT ESSENTIALS TILES -->
+<section class="relative z-10 -mt-10 max-w-[1380px] mx-auto px-margin lg:px-margin-lg w-full">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Tile 1: Headquarters -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-xl flex flex-col justify-between group hover:-translate-y-1 transition-transform duration-300">
+<div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-low text-steel-accent flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-[22px]">corporate_fare</span>
+</div>
+<span class="font-label-technical text-label-technical text-steel-accent uppercase tracking-wider">Genel Merkez Ofis</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-1 mb-2">Bahçelievler / İstanbul</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Mehmetçik Sk. Kat Plaza No:1/1 Kat: 4 Daire: 402, 34180 Bahçelievler
+          </p>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center gap-1 font-label-md text-label-md text-secondary">
+<span class="material-symbols-outlined text-[16px]">navigation</span>
+<a class="hover:underline" href="#harita-bolumu">Haritada İncele</a>
+</div>
+</div>
+<!-- Tile 2: Factory Facility -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-xl flex flex-col justify-between group hover:-translate-y-1 transition-transform duration-300">
+<div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-low text-steel-accent flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-[22px]">precision_manufacturing</span>
+</div>
+<span class="font-label-technical text-label-technical text-steel-accent uppercase tracking-wider">Üretim &amp; İşleme</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-1 mb-2">Hadımköy Sanayi Tesisi</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            İleri CNC Kompozit ve Alüminyum İşleme Sahası, Lojistik ve İskele Dağıtım Merkezi
+          </p>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center gap-1 font-label-md text-label-md text-secondary">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span>ISO 9001:2015 Belgeli</span>
+</div>
+</div>
+<!-- Tile 3: Direct Phone lines -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-xl flex flex-col justify-between group hover:-translate-y-1 transition-transform duration-300">
+<div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-low text-steel-accent flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-[22px]">support_agent</span>
+</div>
+<span class="font-label-technical text-label-technical text-steel-accent uppercase tracking-wider">Hızlı Hat &amp; WhatsApp</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-1 mb-2">Doğrudan İletişim</h3>
+<div class="flex flex-col gap-1 text-on-surface-variant font-body-sm text-body-sm">
+<a class="hover:text-steel-accent transition-colors font-semibold text-on-surface" href="tel:+902125851600">Tel: +90 212 585 16 00</a>
+<a class="hover:text-steel-accent transition-colors flex items-center gap-1" href="https://wa.me/905382713298" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px] text-[#25D366]">chat</span>
+<span>Şantiye Destek: +90 538 271 32 98</span>
+</a>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center gap-1 font-label-md text-label-md text-steel-accent">
+<span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+<span>Hatlar Açık (08:30 - 18:30)</span>
+</div>
+</div>
+<!-- Tile 4: Project Mailboxes -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-xl flex flex-col justify-between group hover:-translate-y-1 transition-transform duration-300">
+<div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-low text-steel-accent flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-[22px]">drafts</span>
+</div>
+<span class="font-label-technical text-label-technical text-steel-accent uppercase tracking-wider">İhale &amp; Şartname</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-1 mb-2">E-Posta Masaları</h3>
+<div class="flex flex-col gap-1 text-on-surface-variant font-body-sm text-body-sm">
+<a class="hover:text-steel-accent transition-colors" href="mailto:info@bialine.com">Genel: info@bialine.com</a>
+<a class="hover:text-steel-accent transition-colors font-semibold text-on-surface" href="mailto:proje@bialine.com">İhale: proje@bialine.com</a>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center gap-1 font-label-md text-label-md text-secondary">
+<span class="material-symbols-outlined text-[16px]">attach_file</span>
+<span>DWG / Revit Kabul Edilir</span>
+</div>
+</div>
+</div>
+</section>
+<!-- TWO-COLUMN WORKHORSE: FORM & SITE SURVEY PIPELINE -->
+<section class="max-w-[1380px] mx-auto px-margin lg:px-margin-lg py-space-3xl w-full" id="teklif-al">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+<!-- LEFT COLUMN: ARCHITECTURAL QUOTE & SAMPLE REQUEST FORM -->
+<div class="lg:col-span-7 bg-surface-container-lowest p-space-lg lg:p-space-xl rounded-xl shadow-xl">
+<div class="flex flex-col gap-1 mb-space-lg pb-space-sm">
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded-sm bg-surface-container-high text-steel-accent font-label-technical text-label-technical uppercase tracking-wider">Form Kodu: PRJ-2025</span>
+<span class="font-label-technical text-label-technical text-on-surface-variant">Gizlilik Korumalı</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-2">Mimari Proje Teklif &amp; Numune Formu</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Aşağıdaki form üzerinden mimari projenizin gereksinimlerini ileterek 24 saat içinde detaylı malzeme dökümü ve statik bütçe teklifi alabilirsiniz.
+          </p>
+</div>
+<form class="flex flex-col gap-space-md" id="projectQuoteForm" onsubmit="event.preventDefault(); document.getElementById('formSuccessModal').classList.remove('hidden');">
+<!-- Row 1: Name & Phone -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface flex items-center justify-between" for="fullName">
+<span>Adınız Soyadınız *</span>
+</label>
+<div class="relative">
+<input class="w-full h-11 px-3.5 bg-canvas-light text-on-surface rounded-DEFAULT focus:outline-none focus:bg-white text-body-md placeholder:text-outline/60 shadow-sm" id="fullName" name="fullName" placeholder="Örn: Mimar Selim Yılmaz" required="" type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface flex items-center justify-between" for="phoneNumber">
+<span>Telefon Numarası *</span>
+</label>
+<div class="relative">
+<input class="w-full h-11 px-3.5 bg-canvas-light text-on-surface rounded-DEFAULT focus:outline-none focus:bg-white text-body-md placeholder:text-outline/60 shadow-sm" id="phoneNumber" name="phoneNumber" placeholder="+90 5XX XXX XX XX" required="" type="tel"/>
+</div>
+</div>
+</div>
+<!-- Row 2: Email & Company -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface" for="emailAddr">E-Posta Adresi *</label>
+<input class="w-full h-11 px-3.5 bg-canvas-light text-on-surface rounded-DEFAULT focus:outline-none focus:bg-white text-body-md placeholder:text-outline/60 shadow-sm" id="emailAddr" name="emailAddr" placeholder="adiniz@mimarlik.com" required="" type="email"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface" for="companyName">Firma / Kurum Adı</label>
+<input class="w-full h-11 px-3.5 bg-canvas-light text-on-surface rounded-DEFAULT focus:outline-none focus:bg-white text-body-md placeholder:text-outline/60 shadow-sm" id="companyName" name="companyName" placeholder="Örn: Arteks İnşaat &amp; Mimarlık" type="text"/>
+</div>
+</div>
+<!-- Row 3: Facade System Selection (Segmented Architectural Pill Selector) -->
+<div class="flex flex-col gap-2 pt-2">
+<label class="font-label-md text-label-md text-on-surface flex items-center justify-between">
+<span>İlgilenilen Cephe Sistem Çözümü *</span>
+<span class="font-label-technical text-label-technical text-steel-accent">Çoklu Seçilebilir</span>
+</label>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+<label class="cursor-pointer relative flex flex-col items-center justify-center p-3 rounded-lg bg-canvas-light hover:bg-surface-container transition-colors text-center group">
+<input checked="" class="peer sr-only" name="system_type" type="checkbox" value="dekoratif"/>
+<span class="material-symbols-outlined text-[24px] text-on-surface-variant peer-checked:text-steel-accent transition-colors">architecture</span>
+<span class="font-label-technical text-label-technical text-on-surface mt-1 peer-checked:text-steel-accent">Dekoratif Söve</span>
+<span class="absolute inset-0 rounded-lg pointer-events-none peer-checked:shadow-[inset_0_0_0_2px_#0369a1] bg-transparent"></span>
+</label>
+<label class="cursor-pointer relative flex flex-col items-center justify-center p-3 rounded-lg bg-canvas-light hover:bg-surface-container transition-colors text-center group">
+<input class="peer sr-only" name="system_type" type="checkbox" value="aluminyum"/>
+<span class="material-symbols-outlined text-[24px] text-on-surface-variant peer-checked:text-steel-accent transition-colors">view_quilt</span>
+<span class="font-label-technical text-label-technical text-on-surface mt-1 peer-checked:text-steel-accent">Alüminyum Kompozit</span>
+<span class="absolute inset-0 rounded-lg pointer-events-none peer-checked:shadow-[inset_0_0_0_2px_#0369a1] bg-transparent"></span>
+</label>
+<label class="cursor-pointer relative flex flex-col items-center justify-center p-3 rounded-lg bg-canvas-light hover:bg-surface-container transition-colors text-center group">
+<input class="peer sr-only" name="system_type" type="checkbox" value="silikon_cam"/>
+<span class="material-symbols-outlined text-[24px] text-on-surface-variant peer-checked:text-steel-accent transition-colors">grid_view</span>
+<span class="font-label-technical text-label-technical text-on-surface mt-1 peer-checked:text-steel-accent">Silikon Cam Cephe</span>
+<span class="absolute inset-0 rounded-lg pointer-events-none peer-checked:shadow-[inset_0_0_0_2px_#0369a1] bg-transparent"></span>
+</label>
+<label class="cursor-pointer relative flex flex-col items-center justify-center p-3 rounded-lg bg-canvas-light hover:bg-surface-container transition-colors text-center group">
+<input class="peer sr-only" name="system_type" type="checkbox" value="seramik"/>
+<span class="material-symbols-outlined text-[24px] text-on-surface-variant peer-checked:text-steel-accent transition-colors">layers</span>
+<span class="font-label-technical text-label-technical text-on-surface mt-1 peer-checked:text-steel-accent">Porselen Seramik</span>
+<span class="absolute inset-0 rounded-lg pointer-events-none peer-checked:shadow-[inset_0_0_0_2px_#0369a1] bg-transparent"></span>
+</label>
+</div>
+</div>
+<!-- Row 4: Project Location & Estimated Metric -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md pt-1">
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface" for="projectLocation">Proje İli / Bölgesi *</label>
+<input class="w-full h-11 px-3.5 bg-canvas-light text-on-surface rounded-DEFAULT focus:outline-none focus:bg-white text-body-md placeholder:text-outline/60 shadow-sm" id="projectLocation" name="projectLocation" placeholder="Örn: Kadıköy, İstanbul" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface" for="projectArea">Tahmini Metraj (m²)</label>
+<select class="w-full h-11 px-3.5 bg-canvas-light text-on-surface rounded-DEFAULT focus:outline-none focus:bg-white text-body-md shadow-sm" id="projectArea" name="projectArea">
+<option value="below500">500 m² altı (Butik Konut / Villa)</option>
+<option selected="" value="500-1500">500 m² - 1.500 m² (Orta Ölçek)</option>
+<option value="1500-5000">1.500 m² - 5.000 m² (Ticari / Rezidans)</option>
+<option value="above5000">5.000 m² ve üzeri (Mega Şantiye / Kentsel Dönüşüm)</option>
+</select>
+</div>
+</div>
+<!-- Row 5: CAD / Architectural Blueprint Upload Area -->
+<div class="flex flex-col gap-1 pt-1">
+<label class="font-label-md text-label-md text-on-surface flex items-center justify-between">
+<span>Mimari Çizim / Cephe Görseli Yükle</span>
+<span class="font-label-technical text-label-technical text-on-surface-variant">DWG, PDF, ZIP (Maks 35 MB)</span>
+</label>
+<div class="relative group p-6 rounded-xl bg-canvas-light hover:bg-surface-container transition-all flex flex-col items-center justify-center text-center cursor-pointer shadow-sm" id="dropZone">
+<input class="absolute inset-0 opacity-0 cursor-pointer w-full h-full" id="cadFile" name="cadFile" onchange="document.getElementById('fileNameDisplay').textContent = this.files[0] ? this.files[0].name : 'Dosya seçilmedi';" type="file"/>
+<div class="w-12 h-12 rounded-full bg-surface-container-high text-steel-accent flex items-center justify-center mb-2 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[24px]">cloud_upload</span>
+</div>
+<p class="font-body-md text-body-md font-semibold text-on-surface">Mimari kesit veya DWG projenizi buraya sürükleyin</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5" id="fileNameDisplay">veya cihazınızdan dosya seçin</p>
+</div>
+</div>
+<!-- Row 6: Project Note / Scope Details -->
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface" for="projectDetails">Proje Notları &amp; Özel Teknik Şartname</label>
+<textarea class="w-full p-3.5 bg-canvas-light text-on-surface rounded-DEFAULT focus:outline-none focus:bg-white text-body-md placeholder:text-outline/60 shadow-sm" id="projectDetails" name="projectDetails" placeholder="Örn: Rüzgâr yükü hesabı gerektiren 18 katlı kule projesi, A2 yanmazlık sınıfı talep edilmektedir..." rows="3"></textarea>
+</div>
+<!-- Row 7: KVKK Consent Checkbox -->
+<div class="flex items-start gap-3 pt-2">
+<input class="mt-1 h-4 w-4 rounded-DEFAULT accent-steel-accent cursor-pointer" id="kvkkCheck" name="kvkkCheck" required="" type="checkbox"/>
+<label class="font-body-sm text-body-sm text-on-surface-variant cursor-pointer" for="kvkkCheck">
+              Bialine Mühendislik'in <a class="text-steel-accent underline hover:text-secondary" data-path="kvkk" href="#">KVKK Aydınlatma Metni</a>'ni okudum, kişisel verilerimin teklif ve numune süreci kapsamında işlenmesini onaylıyorum.
+            </label>
+</div>
+<!-- Action Button -->
+<div class="pt-space-sm flex items-center gap-space-md">
+<button class="h-12 px-8 bg-slate-surface text-pure-white hover:bg-steel-accent font-label-lg text-label-lg rounded-DEFAULT transition-all flex items-center gap-2 shadow-lg group" type="submit">
+<span>Teklif &amp; Numune Talep Et</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<div class="hidden sm:flex items-center gap-2 text-on-surface-variant font-label-technical text-label-technical">
+<span class="material-symbols-outlined text-[16px] text-emerald-600">verified_user</span>
+<span>100% Ücretsiz Keşif &amp; Numune</span>
+</div>
+</div>
+</form>
+</div>
+<!-- RIGHT COLUMN: INTERACTIVE MAP & SITE SURVEY PIPELINE -->
+<div class="lg:col-span-5 flex flex-col gap-space-lg">
+<!-- MAP PANEL (Styled as an engineered geolocation hub) -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-xl flex flex-col gap-space-md" id="harita-bolumu">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-label-technical text-label-technical text-steel-accent uppercase tracking-wider">Konum Bilgisi</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Merkez Ofis Koordinatları</h3>
+</div>
+<a class="h-8 px-3 rounded-DEFAULT bg-surface-container-high hover:bg-secondary hover:text-pure-white transition-colors text-steel-accent font-label-technical text-label-technical flex items-center gap-1" href="https://maps.google.com/?q=Bahcelievler+Istanbul+Bialine" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[14px]">directions</span>
+<span>Yol Tarifi Al</span>
+</a>
+</div>
+<!-- Real Map Provider Integration using Google Maps Static Container -->
+<div class="relative w-full h-64 rounded-lg overflow-hidden shadow-sm" data-location="Bahcelievler, Istanbul, Turkey" style="">
+<div class="w-full h-full bg-cover bg-center" data-alt="Stylized modern architectural bird-eye satellite and street map overview of Bahcelievler Istanbul business district, clean vector style with deep blue ocean tones and minimalist road grid accents" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCByuE9T01leAJ2b-Dqwh9debecpFdKAG6c5EoGUtDg-XLlsZgIdjrI9beIH7RzQ7_TI6BipwveOkx-OTUeqKywDmEL_0TUcnx6aLncKaCzX3XaE7SRtez8wx9LlsU9aX3cMxvpv7gHaBOMymNhJ9xoBp5fIoVC35QPMqLyp_a5NaFa_6p_y3zk0fuEQdhWExB_mME5cJlGQ98drnNQmpbcDDsXI4gIDIHweBQRsQk8')"></div>
+<!-- Floating Map Glass Tag -->
+<div class="absolute bottom-3 left-3 right-3 bg-slate-surface/90 backdrop-blur-md p-3 rounded-lg text-pure-white flex items-center justify-between shadow-lg">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-full bg-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px] text-pure-white">location_on</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-pure-white leading-tight">Bialine Cephe Çözümleri</p>
+<p class="font-label-technical text-label-technical text-pale-steel">41.0028° N, 28.8624° E • Kat Plaza D:402</p>
+</div>
+</div>
+<span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping"></span>
+</div>
+</div>
+<!-- Quick Navigation Details -->
+<div class="grid grid-cols-2 gap-2 pt-1 font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-steel-accent">tram</span>
+<span>Metrobüs &amp; Metroya 450m</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-steel-accent">local_parking</span>
+<span>Misafir Otoparkı Mevcut</span>
+</div>
+</div>
+</div>
+<!-- SITE SURVEY & CONTRACT PIPELINE CARD -->
+<div class="bg-primary-container text-on-primary p-space-lg lg:p-space-xl rounded-xl shadow-xl flex flex-col gap-space-lg relative overflow-hidden">
+<div class="relative z-10">
+<div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-white/10 text-secondary-container font-label-technical text-label-technical tracking-widest uppercase mb-2">
+<span class="material-symbols-outlined text-[14px]">timeline</span>
+<span>Mühendislik Akışı</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-pure-white">Şantiye &amp; İmalat Sürecimiz Nasıl İşler?</h3>
+<p class="font-body-sm text-body-sm text-pale-steel mt-1">
+              Bialine ile cephe iş birlikleri hassas toleranslar ve net bir zaman çizelgesiyle yönetilir:
+            </p>
+</div>
+<!-- Step Progression Timeline -->
+<div class="relative z-10 flex flex-col gap-space-md">
+<!-- Step 1 -->
+<div class="flex items-start gap-space-md group">
+<div class="w-8 h-8 rounded-full bg-slate-surface text-secondary-container font-label-md text-label-md flex items-center justify-center shrink-0 shadow-md">
+                01
+              </div>
+<div class="flex flex-col">
+<h4 class="font-headline-sm text-headline-sm text-pure-white">Mimari Proje Analizi</h4>
+<p class="font-body-sm text-body-sm text-pale-steel">
+                  DWG/BIM modelleri incelenerek rüzgâr yükü, ısı köprüleri ve profil taşıyıcı akslar belirlenir.
+                </p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex items-start gap-space-md group">
+<div class="w-8 h-8 rounded-full bg-slate-surface text-secondary-container font-label-md text-label-md flex items-center justify-center shrink-0 shadow-md">
+                02
+              </div>
+<div class="flex flex-col">
+<h4 class="font-headline-sm text-headline-sm text-pure-white">Numune &amp; Birebir Kesit Sunumu</h4>
+<p class="font-body-sm text-body-sm text-pale-steel">
+                  1:1 ölçekli profil mock-up numuneleri şantiyenize veya mimari ofisinize kargo ile ulaştırılır.
+                </p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex items-start gap-space-md group">
+<div class="w-8 h-8 rounded-full bg-slate-surface text-secondary-container font-label-md text-label-md flex items-center justify-center shrink-0 shadow-md">
+                03
+              </div>
+<div class="flex flex-col">
+<h4 class="font-headline-sm text-headline-sm text-pure-white">Statik Rapor &amp; Sabit Bütçelendirme</h4>
+<p class="font-body-sm text-body-sm text-pale-steel">
+                  EN 13830 normlarına uygun mühendislik raporu ile kur garantili şeffaf fiyatlandırma verilir.
+                </p>
+</div>
+</div>
+<!-- Step 4 -->
+<div class="flex items-start gap-space-md group">
+<div class="w-8 h-8 rounded-full bg-secondary text-pure-white font-label-md text-label-md flex items-center justify-center shrink-0 shadow-md">
+                04
+              </div>
+<div class="flex flex-col">
+<h4 class="font-headline-sm text-headline-sm text-pure-white">Hadımköy İmalat &amp; Şantiye Montajı</h4>
+<p class="font-body-sm text-body-sm text-pale-steel">
+                  CNC tesislerimizde milimetrik kesilen paneller kendi uzman iskele ve montaj ekiplerimizce uygulanır.
+                </p>
+</div>
+</div>
+</div>
+<!-- Bottom Assurance Badge -->
+<div class="relative z-10 p-3 rounded-lg bg-white/5 backdrop-blur-sm flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-container text-[24px]">verified</span>
+<div class="text-pale-steel font-body-sm text-body-sm">
+<strong class="text-pure-white">10 Yıl Sistem Garantisi:</strong> Tüm cephe ve ankraj bileşenlerinde paslanmazlık ve sızdırmazlık taahhüdü.
+            </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQS (FREQUENTLY ASKED ARCHITECTURAL QUESTIONS) -->
+<section class="bg-surface-container-low py-space-3xl w-full">
+<div class="max-w-[1380px] mx-auto px-margin lg:px-margin-lg">
+<div class="text-center max-w-2xl mx-auto mb-space-2xl">
+<span class="font-label-technical text-label-technical text-steel-accent uppercase tracking-widest">Merak Edilenler</span>
+<h2 class="font-headline-xl text-headline-xl text-on-surface mt-1">Sıkça Sorulan Sorular</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+          Teklif alma süreci, mimari numune talepleri ve şantiye operasyonlarımız hakkında en çok yöneltilen sorular.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- FAQ 1 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-md flex flex-col justify-between">
+<div>
+<div class="w-8 h-8 rounded-full bg-surface-container-high text-steel-accent flex items-center justify-center mb-space-sm font-label-md text-label-md">
+              ?
+            </div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Mimari ofislere ücretsiz numune gönderimi yapıyor musunuz?</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Evet. Türkiye geneli tüm mimarlık ofisleri ve ana yüklenicilere, talep ettikleri alüminyum profil kesitleri, seramik derz klipsleri ve söve kesit numunelerini ücretsiz kargo ile ulaştırıyoruz.
+            </p>
+</div>
+<div class="mt-space-md pt-space-xs text-steel-accent font-label-technical text-label-technical uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">local_shipping</span>
+<span>24-48 Saatte Sevk</span>
+</div>
+</div>
+<!-- FAQ 2 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-md flex flex-col justify-between">
+<div>
+<div class="w-8 h-8 rounded-full bg-surface-container-high text-steel-accent flex items-center justify-center mb-space-sm font-label-md text-label-md">
+              ?
+            </div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Şantiyede montaj ve iskele kurulumunu üstleniyor musunuz?</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Bialine olarak hem sadece malzeme temini (üretim/tedarik) hem de "anahtar teslim cephe montajı" hizmeti vermekteyiz. Kendi sertifikalı montaj teknisyenlerimiz ve iskele ekiplerimiz sahada görev almaktadır.
+            </p>
+</div>
+<div class="mt-space-md pt-space-xs text-steel-accent font-label-technical text-label-technical uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">engineering</span>
+<span>Anahtar Teslim Uygulama</span>
+</div>
+</div>
+<!-- FAQ 3 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-md flex flex-col justify-between">
+<div>
+<div class="w-8 h-8 rounded-full bg-surface-container-high text-steel-accent flex items-center justify-center mb-space-sm font-label-md text-label-md">
+              ?
+            </div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Yangın ve ısı yalıtım sertifikasyonunuz var mı?</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Ürünlerimiz A2-s1,d0 yanmazlık sınıfı yangın dayanım belgelerine, CE ve ISO 9001 sertifikasyonuna sahiptir. Taşyünü ve havalandırmalı cephe detaylarımız güncel Türkiye Binaların Yangından Korunması Yönetmeliği'ne %100 uyumludur.
+            </p>
+</div>
+<div class="mt-space-md pt-space-xs text-steel-accent font-label-technical text-label-technical uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">fire_extinguisher</span>
+<span>A2 Yanmazlık Belgesi</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SUCCESS CONFIRMATION MODAL -->
+<div class="hidden fixed inset-0 z-50 flex items-center justify-center bg-slate-surface/75 backdrop-blur-md p-4" id="formSuccessModal">
+<div class="bg-surface-container-lowest max-w-md w-full p-space-xl rounded-xl shadow-2xl flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-full bg-surface-container-low text-steel-accent flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-[36px]">check_circle</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface mb-1">Talebiniz Alındı</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-lg">
+        Proje detaylarınız ve mimari çizimleriniz teknik ofisimize ulaştı. 4 iş saati içinde statik departmanımız sizinle temasa geçecektir.
+      </p>
+<button class="h-11 px-8 bg-slate-surface text-pure-white hover:bg-steel-accent font-label-lg text-label-lg rounded-DEFAULT transition-all" onclick="document.getElementById('formSuccessModal').classList.add('hidden'); document.getElementById('projectQuoteForm').reset();" type="button">
+        Tamamdır
+      </button>
+</div>
+</div>
+</div></main>
+<!-- FOOTER WITH WHITE LOGO https://lh3.googleusercontent.com/aida/ALJJyrAey97gfKDy49zhY5whIg8F0F6THpuF0Jrskq4wTqh_iwP1IjphrDqi71yTRw9lNvClkSaPOHx5ztXVspIknw4wCyIjZzxbxncdd9ts3yxPvezbsCrcQbZmdwVxSePzWOjSvFuoXcoPpcfCUBVUFk168Bgp71pXwmtkxjIsDzAXBBK3RdhFea6KFdn8TX5ArCgNR8udar8aiRAEvomSZYv0czuJfsUMUfJdLua-YnwkFg -->
+<footer class="w-full bg-primary-container text-on-primary border-t border-slate-surface">
+<div class="max-w-[1380px] mx-auto px-margin lg:px-margin-lg py-space-3xl">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-lg pb-space-2xl border-b border-white/10">
+<div class="lg:col-span-4 flex flex-col gap-space-md">
+<div class="flex items-center gap-space-sm">
+<img alt="Bialine" class="h-8 w-auto" src="https://lh3.googleusercontent.com/aida/ALJJyrAey97gfKDy49zhY5whIg8F0F6THpuF0Jrskq4wTqh_iwP1IjphrDqi71yTRw9lNvClkSaPOHx5ztXVspIknw4wCyIjZzxbxncdd9ts3yxPvezbsCrcQbZmdwVxSePzWOjSvFuoXcoPpcfCUBVUFk168Bgp71pXwmtkxjIsDzAXBBK3RdhFea6KFdn8TX5ArCgNR8udar8aiRAEvomSZYv0czuJfsUMUfJdLua-YnwkFg"/>
+</div>
+<p class="font-body-md text-body-md text-pale-steel max-w-sm">
+          Yapıya Değer, Cepheye Kimlik. Kalıcı mimari ve dekoratif cephe çözümleri ile estetik ve mühendisliği buluşturuyoruz.
+        </p>
+<div class="flex items-center gap-space-sm pt-space-xs">
+<span class="px-space-sm py-space-xs bg-white/5 border border-white/10 rounded-DEFAULT font-label-technical text-label-technical text-pale-steel">ISO 9001:2015</span>
+<span class="px-space-sm py-space-xs bg-white/5 border border-white/10 rounded-DEFAULT font-label-technical text-label-technical text-pale-steel">CE CERTIFIED</span>
+<span class="px-space-sm py-space-xs bg-white/5 border border-white/10 rounded-DEFAULT font-label-technical text-label-technical text-pale-steel">EN 13830</span>
+</div>
+</div>
+<div class="lg:col-span-2 flex flex-col gap-space-md">
+<h4 class="font-label-technical text-label-technical uppercase tracking-widest text-pure-white">Kurumsal</h4>
+<ul class="flex flex-col gap-space-sm font-body-sm text-body-sm text-pale-steel">
+<li><a class="hover:text-pure-white transition-colors" data-path="anasayfa" href="#">Anasayfa</a></li>
+<li><a class="hover:text-pure-white transition-colors" data-path="hakkimizda" href="#">Hakkımızda</a></li>
+<li><a class="hover:text-pure-white transition-colors" data-path="cephe-sistem-cozumleri" href="#">Cephe Sistem Çözümleri</a></li>
+<li><a class="hover:text-pure-white transition-colors" data-path="referanslar" href="#">Referanslar</a></li>
+<li><a class="hover:text-pure-white transition-colors" data-path="katalog" href="#">Katalog 2025</a></li>
+<li><a class="hover:text-pure-white transition-colors" data-path="iletisim" href="#iletisim-bolumu">İletişim</a></li>
+</ul>
+</div>
+<div class="lg:col-span-3 flex flex-col gap-space-md">
+<h4 class="font-label-technical text-label-technical uppercase tracking-widest text-pure-white">Çözümlerimiz</h4>
+<ul class="flex flex-col gap-space-sm font-body-sm text-body-sm text-pale-steel">
+<li><a class="hover:text-pure-white transition-colors" data-path="cephe-sistem-cozumleri" href="#cozumler">Dekoratif Cephe Sistemleri</a></li>
+<li><a class="hover:text-pure-white transition-colors" data-path="cephe-sistem-cozumleri" href="#cozumler">Alüminyum Cephe Sistemleri</a></li>
+<li><a class="hover:text-pure-white transition-colors" data-path="cephe-sistem-cozumleri" href="#cozumler">Silikon Cam Cephe Sistemleri</a></li>
+<li><a class="hover:text-pure-white transition-colors" data-path="cephe-sistem-cozumleri" href="#cozumler">Seramik Cephe Sistemleri</a></li>
+<li><a class="hover:text-pure-white transition-colors" data-path="cephe-sistem-cozumleri" href="#cozumler">Söve &amp; Harpuşta Profilleri</a></li>
+</ul>
+</div>
+<div class="lg:col-span-3 flex flex-col gap-space-md">
+<h4 class="font-label-technical text-label-technical uppercase tracking-widest text-pure-white">İletişim Detayları</h4>
+<ul class="flex flex-col gap-space-sm font-body-sm text-body-sm text-pale-steel">
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-steel-accent shrink-0">location_on</span>
+<span>Bahçelievler / İstanbul, Türkiye</span>
+</li>
+<li class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-steel-accent shrink-0">call</span>
+<a class="hover:text-pure-white transition-colors" href="tel:+902125851600">+90 212 585 16 00</a>
+</li>
+<li class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-steel-accent shrink-0">phone_iphone</span>
+<a class="hover:text-pure-white transition-colors" href="tel:+905382713298">+90 538 271 32 98</a>
+</li>
+<li class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-steel-accent shrink-0">mail</span>
+<a class="hover:text-pure-white transition-colors" href="mailto:info@bialine.com">info@bialine.com</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="pt-space-xl flex flex-col md:flex-row items-center justify-between gap-space-md font-body-sm text-body-sm text-pale-steel">
+<p>© 2025 Bialine - Cephe Sistem Çözümleri. Tüm hakları saklıdır.</p>
+<div class="flex items-center gap-space-lg">
+<a class="hover:text-pure-white transition-colors" data-path="gizlilik-politikasi" href="#">Gizlilik Politikası</a>
+<a class="hover:text-pure-white transition-colors" data-path="kullanim-kosullari" href="#">Kullanım Koşulları</a>
+<a class="hover:text-pure-white transition-colors" data-path="kvkk" href="#">KVKK Aydınlatma</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
